@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">جليستي - Babysitter Express</string>
+    <string name="welcome_title">مرحباً بكم في تطبيق جليستي 👶</string>
+    <string name="welcome_subtitle">المنصة الأسهل والأسرع لحجز جليسة أطفال مؤهلة</string>
+    <string name="parent_name">اسم ولي الأمر</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="phone">رقم الهاتف</string>
+    <string name="password">كلمة المرور</string>
+    <string name="login_btn">تسجيل الدخول وبدء الحجز</string>
+
+    <string name="booking_title">تفاصيل الحجز</string>
+    <string name="select_babysitter">اختر جليسة الأطفال</string>
+    <string name="select_date">اختر تاريخ الحجز</string>
+    <string name="select_day">اختر اليوم</string>
+    <string name="select_start_time">ساعة البدء</string>
+    <string name="num_hours">عدد الساعات</string>
+    <string name="total_price">إجمالي التكلفة:</string>
+    <string name="proceed_to_payment">الانتقال إلى تفاصيل الدفع</string>
+
+    <string name="payment_title">الدفع والشروط</string>
+    <string name="payment_method">اختر طريقة الدفع</string>
+    <string name="credit_card">بطاقة ائتمان (فيزا / ماستركارد)</string>
+    <string name="cash">دفع نقدي عند الخدمة (كاش)</string>
+    <string name="card_number">رقم البطاقة (16 رقم)</string>
+    <string name="card_expiry">تاريخ الانتهاء (MM/YY)</string>
+    <string name="card_cvv">رمز الأمان (CVV)</string>
+    <string name="card_holder">اسم صاحب البطاقة</string>
+    <string name="terms_title">الشروط والأحكام:</string>
+    <string name="terms_text">1. يرجى التواجد في المنزل قبل 10 دقائق من موعد وصول الجليسة.\n2. الإلغاء مجاني حتى 12 ساعة قبل الموعد المحدد.\n3. التطبيق يضمن سلامة وأمان أطفالكم ويراقب جودة الخدمة.</string>
+    <string name="agree_terms">أوافق على جميع الشروط والأحكام وسياسة الخصوصية</string>
+    <string name="confirm_booking">تأكيد الحجز والدفع</string>
+
+    <string name="summary_title">تأكيد الحجز بنجاح!</string>
+    <string name="summary_subtitle">شكراً لك! تم تسجيل حجزك بنجاح وسيتم التواصل معك.</string>
+    <string name="booking_details_header">ملخص بيانات الحجز</string>
+    <string name="new_booking">إجراء حجز جديد</string>
+</resources>
